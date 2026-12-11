@@ -72,7 +72,7 @@
 ### 安装步骤
 
 1. 打开 [**Releases 页面**](https://github.com/HDC327/cs2-match-scout/releases/latest)，下载最新版本的 Windows 安装程序：  
-   `CS2-Match-Scout_1.1.0_x64-setup.exe`（29.00 MiB）
+   [`CS2-Match-Scout_1.1.1_x64-setup.exe`](https://github.com/HDC327/cs2-match-scout/releases/download/v1.1.1/CS2-Match-Scout_1.1.1_x64-setup.exe)（29.00 MiB）
 2. 双击运行安装程序，阅读免责声明后按向导完成安装（支持仅当前用户安装，无需复杂配置；已安装旧版可直接覆盖升级，本地配置与缓存会自动保留）。
 3. 首次打开后，跟随 **3 步引导向导** 即可快速完成：
    - 自动探测本机已安装的 5E / 完美客户端与 CS2 游戏目录；
@@ -82,11 +82,13 @@
 > **关于 Windows SmartScreen 提示**：由于个人独立工具尚未购买商业代码签名证书，首次双击 `.exe` 安装包时 Windows Defender 可能会弹出「Windows 已保护你的电脑」提示。你可以点击 **「更多信息」 → 「仍要运行」** 继续安装，也可以在 PowerShell 中核对下方 SHA-256 校验值确认文件未被篡改：
 >
 > ```powershell
-> Get-FileHash .\CS2-Match-Scout_1.1.0_x64-setup.exe -Algorithm SHA256
+> Get-FileHash .\CS2-Match-Scout_1.1.1_x64-setup.exe -Algorithm SHA256
 > ```
 >
-> `v1.1.0` 官方 SHA-256：  
-> `5D75DD7CBFD263CB18F985A07237CA23A6E8012AF34043308DDD8AF4986B3836`
+> `v1.1.1` 官方 SHA-256：  
+> `B7DDEE2A29F8F7FB6B9FDDA86480DA0038C56AA5DB590459DE8D258A5AF4D408`
+>
+> [下载 SHA256SUMS.txt](https://github.com/HDC327/cs2-match-scout/releases/download/v1.1.1/SHA256SUMS.txt)
 
 ---
 
@@ -119,6 +121,12 @@
 ---
 
 ## 版本更新记录
+
+### v1.1.1（2026-12-11）
+
+- **开黑对比与分队**按选定平台计算，另一平台的成绩独立展示。展开近期战绩时以正在查看的玩家为视角。
+- **对局监测和手机副屏**在热身时保留选人流程，切局或切换档案后及时更新。窄窗口里的战术板可完整显示敌情和经济。
+- **完美同步、录像分析与快捷查询**反馈更一致。慢速录像有更充足的解析时间，回到查询首页可刷新最近一场。
 
 ### v1.1.0（2026-12-11）
 - **完美 / 5E 双平台独立评分与单场 Rating 补齐**：个人战绩、查户口弹窗与开黑分队全面拆分完美和 5E 独立评分并校准完美天梯段位；完美近战展开与赛后复盘表补齐 10 人真实 Rating 与助攻，点开「查户口」弹窗默认直达对局来源平台
