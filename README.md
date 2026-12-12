@@ -52,6 +52,7 @@
 | **`F8`** | 游戏内执行 `status`，桌面端热身抢先读取本局 10 人名单 |
 | **`F9`** | 在 CS2 控制台展开完整的 10 人实力对比与重点注意简报 |
 | **`F10` / `F11`** | 分别发送我方 / 对方精简简报到队内聊天框 |
+| **`Home`** | 完美对局中在个人控制台查看敌情和可能掉枪的点位 |
 
 ### 3. 赛后复盘 · 开黑分析 · 开箱即用桌面端
 
@@ -72,7 +73,7 @@
 ### 安装步骤
 
 1. 打开 [**Releases 页面**](https://github.com/HDC327/cs2-match-scout/releases/latest)，下载最新版本的 Windows 安装程序：  
-   [`CS2-Match-Scout_1.1.1_x64-setup.exe`](https://github.com/HDC327/cs2-match-scout/releases/download/v1.1.1/CS2-Match-Scout_1.1.1_x64-setup.exe)（29.00 MiB）
+   [`CS2-Match-Scout_1.2.0_x64-setup.exe`](https://github.com/HDC327/cs2-match-scout/releases/download/v1.2.0/CS2-Match-Scout_1.2.0_x64-setup.exe)（27.42 MiB）
 2. 双击运行安装程序，阅读免责声明后按向导完成安装（支持仅当前用户安装，无需复杂配置；已安装旧版可直接覆盖升级，本地配置与缓存会自动保留）。
 3. 首次打开后，跟随 **3 步引导向导** 即可快速完成：
    - 自动探测本机已安装的 5E / 完美客户端与 CS2 游戏目录；
@@ -82,13 +83,13 @@
 > **关于 Windows SmartScreen 提示**：由于个人独立工具尚未购买商业代码签名证书，首次双击 `.exe` 安装包时 Windows Defender 可能会弹出「Windows 已保护你的电脑」提示。你可以点击 **「更多信息」 → 「仍要运行」** 继续安装，也可以在 PowerShell 中核对下方 SHA-256 校验值确认文件未被篡改：
 >
 > ```powershell
-> Get-FileHash .\CS2-Match-Scout_1.1.1_x64-setup.exe -Algorithm SHA256
+> Get-FileHash .\CS2-Match-Scout_1.2.0_x64-setup.exe -Algorithm SHA256
 > ```
 >
-> `v1.1.1` 官方 SHA-256：  
-> `B7DDEE2A29F8F7FB6B9FDDA86480DA0038C56AA5DB590459DE8D258A5AF4D408`
+> `v1.2.0` 官方 SHA-256：  
+> `CEE6D98F8B08BDD040F79B3B0C3699C870C1D46BD328C7CC570545BB3A5071D5`
 >
-> [下载 SHA256SUMS.txt](https://github.com/HDC327/cs2-match-scout/releases/download/v1.1.1/SHA256SUMS.txt)
+> [下载 SHA256SUMS.txt](https://github.com/HDC327/cs2-match-scout/releases/download/v1.2.0/SHA256SUMS.txt)
 
 ---
 
@@ -121,6 +122,13 @@
 ---
 
 ## 版本更新记录
+
+### v1.2.0（2026-12-12）
+
+- 完美对局中按默认热键 `Home`，可在个人控制台查看本回合可能掉落长枪或 AWP 的点位。手机副屏与 Steam 战术板上，新击杀只刷新对应对手的点位计时，M4A4 和 M4A1-S 的简称也已修正。
+- 「查户口」弹窗把头像、账号和平台切换集中在顶部，展开账号资料即可查看公开的 Steam 库存、勋章和纪念币。
+- 个人战绩的地图行补上图标，地图和武器小图随安装包提供，常看的头像与饰品图支持本机缓存。
+- 查询候选、战绩详情、分队条件和设置面板在展开与收起时更平滑。对局监测的绑定命令与复制按钮在窄窗口里也能排在一起。
 
 ### v1.1.1（2026-12-11）
 
